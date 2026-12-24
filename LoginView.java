@@ -9,8 +9,12 @@ import javax.swing.JOptionPane;
  * @author Naveed Akhdan
  */
 public class LoginView extends javax.swing.JFrame {
-    String usernameValid = "PrabowoS";
-    String passwordValid = "bowoluvBunTEDD";
+    String[][] daftarAkun = {
+        {"Admin", "admin321"},
+        {"Hanafi", "hanafi123"},
+        {"Akhdan", "akhdan123"},
+        {"Annisa", "annisa123"}
+    };
 
     /**
      * Creates new form LoginView
@@ -20,8 +24,8 @@ public class LoginView extends javax.swing.JFrame {
         setTitle("NilaiKu - Login");
         setSize(450, 380);
         setLocationRelativeTo(null);
-        setIconImage(new javax.swing.ImageIcon(getClass().getResource("/nilaiku/logo.png")).getImage());
-        javax.swing.ImageIcon iconAsli = new javax.swing.ImageIcon(getClass().getResource("/nilaiku/logo.png"));
+        setIconImage(new javax.swing.ImageIcon(getClass().getResource("/nilaiku/Logo.png")).getImage());
+        javax.swing.ImageIcon iconAsli = new javax.swing.ImageIcon(getClass().getResource("/nilaiku/Logo.png"));
         java.awt.Image imgResize = iconAsli.getImage().getScaledInstance(36, 36, java.awt.Image.SCALE_SMOOTH);
         lblLogo.setIcon(new javax.swing.ImageIcon(imgResize));
         lblLogo.setText("");
@@ -100,7 +104,7 @@ public class LoginView extends javax.swing.JFrame {
 
         jLabel5.setFont(new java.awt.Font("Segoe UI", 2, 12)); // NOI18N
         jLabel5.setForeground(new java.awt.Color(153, 153, 153));
-        jLabel5.setText("Login Default: PrabowoS / bowoluvBunTEDD");
+        jLabel5.setText("Login Default: Admin / admin321");
 
         javax.swing.GroupLayout jPanel1Layout = new javax.swing.GroupLayout(jPanel1);
         jPanel1.setLayout(jPanel1Layout);
@@ -127,14 +131,14 @@ public class LoginView extends javax.swing.JFrame {
                         .addComponent(jLabel1))
                     .addGroup(jPanel1Layout.createSequentialGroup()
                         .addGap(96, 96, 96)
-                        .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING)
-                            .addComponent(jLabel5)
-                            .addGroup(jPanel1Layout.createSequentialGroup()
-                                .addComponent(btnLogin)
-                                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
-                                .addComponent(btnReset)
-                                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
-                                .addComponent(btnKeluar)))))
+                        .addComponent(btnLogin)
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
+                        .addComponent(btnReset)
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
+                        .addComponent(btnKeluar))
+                    .addGroup(jPanel1Layout.createSequentialGroup()
+                        .addGap(129, 129, 129)
+                        .addComponent(jLabel5)))
                 .addContainerGap(82, Short.MAX_VALUE))
         );
         jPanel1Layout.setVerticalGroup(
@@ -159,9 +163,9 @@ public class LoginView extends javax.swing.JFrame {
                     .addComponent(btnLogin)
                     .addComponent(btnReset)
                     .addComponent(btnKeluar))
-                .addGap(26, 26, 26)
+                .addGap(27, 27, 27)
                 .addComponent(jLabel5)
-                .addContainerGap(50, Short.MAX_VALUE))
+                .addContainerGap(49, Short.MAX_VALUE))
         );
 
         javax.swing.GroupLayout layout = new javax.swing.GroupLayout(getContentPane());
@@ -191,7 +195,15 @@ public class LoginView extends javax.swing.JFrame {
             return;
         }
 
-        if (user.equalsIgnoreCase(usernameValid) && pass.equals(passwordValid)) {
+        boolean loginBerhasil = false;
+        for (String[] akun : daftarAkun) {
+            if (user.equalsIgnoreCase(akun[0]) && pass.equals(akun[1])) {
+                loginBerhasil = true;
+                break;
+            }
+        }
+
+        if (loginBerhasil) {
             InputNilaiView inputView = new InputNilaiView(user);
             inputView.setLocationRelativeTo(null);
             inputView.setVisible(true);
