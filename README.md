@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="src/nilaiku/Logo.png" alt="Logo NilaiKu" width="120" />
+  <img src="src/Logo.png" alt="Logo NilaiKu" width="120" />
   <h1>NilaiKu — Sistem Manajemen Nilai Mahasiswa</h1>
   <p><strong>Final Project Mata Kuliah - Dasar Pemrograman</strong></p>
   <p>
