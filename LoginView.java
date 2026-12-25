@@ -25,10 +25,11 @@ public class LoginView extends javax.swing.JFrame {
         setSize(450, 380);
         setLocationRelativeTo(null);
         setIconImage(new javax.swing.ImageIcon(getClass().getResource("/nilaiku/Logo.png")).getImage());
-        javax.swing.ImageIcon iconAsli = new javax.swing.ImageIcon(getClass().getResource("/nilaiku/Logo.png"));
-        java.awt.Image imgResize = iconAsli.getImage().getScaledInstance(36, 36, java.awt.Image.SCALE_SMOOTH);
+        javax.swing.ImageIcon iconWordmark = new javax.swing.ImageIcon(getClass().getResource("/nilaiku/LogoNilaiKu.png"));
+        java.awt.Image imgResize = iconWordmark.getImage().getScaledInstance(240, 80, java.awt.Image.SCALE_SMOOTH);
         lblLogo.setIcon(new javax.swing.ImageIcon(imgResize));
         lblLogo.setText("");
+        lblLogo.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
     }
 
     /**
@@ -41,8 +42,6 @@ public class LoginView extends javax.swing.JFrame {
     private void initComponents() {
 
         jPanel1 = new javax.swing.JPanel();
-        jLabel1 = new javax.swing.JLabel();
-        jLabel2 = new javax.swing.JLabel();
         jLabel3 = new javax.swing.JLabel();
         txtUsername = new javax.swing.JTextField();
         jLabel4 = new javax.swing.JLabel();
@@ -61,14 +60,6 @@ public class LoginView extends javax.swing.JFrame {
 
         jPanel1.setBackground(new java.awt.Color(245, 247, 250));
         jPanel1.setPreferredSize(new java.awt.Dimension(420, 320));
-
-        jLabel1.setFont(new java.awt.Font("MS UI Gothic", 1, 24)); // NOI18N
-        jLabel1.setLabelFor(jLabel1);
-        jLabel1.setText("NILAIKU");
-        jLabel1.setAlignmentY(0.1F);
-
-        jLabel2.setLabelFor(jLabel2);
-        jLabel2.setText("Sistem Manajemen Nilai Mahasiswa");
 
         jLabel3.setLabelFor(jLabel3);
         jLabel3.setText("Username:");
@@ -122,14 +113,6 @@ public class LoginView extends javax.swing.JFrame {
                             .addComponent(txtUsername, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
                             .addComponent(txtPassword)))
                     .addGroup(jPanel1Layout.createSequentialGroup()
-                        .addGap(115, 115, 115)
-                        .addComponent(jLabel2))
-                    .addGroup(jPanel1Layout.createSequentialGroup()
-                        .addGap(143, 143, 143)
-                        .addComponent(lblLogo, javax.swing.GroupLayout.PREFERRED_SIZE, 42, javax.swing.GroupLayout.PREFERRED_SIZE)
-                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                        .addComponent(jLabel1))
-                    .addGroup(jPanel1Layout.createSequentialGroup()
                         .addGap(96, 96, 96)
                         .addComponent(btnLogin)
                         .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
@@ -138,19 +121,18 @@ public class LoginView extends javax.swing.JFrame {
                         .addComponent(btnKeluar))
                     .addGroup(jPanel1Layout.createSequentialGroup()
                         .addGap(129, 129, 129)
-                        .addComponent(jLabel5)))
+                        .addComponent(jLabel5))
+                    .addGroup(jPanel1Layout.createSequentialGroup()
+                        .addGap(97, 97, 97)
+                        .addComponent(lblLogo, javax.swing.GroupLayout.PREFERRED_SIZE, 240, javax.swing.GroupLayout.PREFERRED_SIZE)))
                 .addContainerGap(82, Short.MAX_VALUE))
         );
         jPanel1Layout.setVerticalGroup(
             jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(jPanel1Layout.createSequentialGroup()
-                .addGap(38, 38, 38)
-                .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING, false)
-                    .addComponent(lblLogo, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
-                    .addComponent(jLabel1, javax.swing.GroupLayout.DEFAULT_SIZE, 39, Short.MAX_VALUE))
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                .addComponent(jLabel2)
-                .addGap(28, 28, 28)
+                .addGap(36, 36, 36)
+                .addComponent(lblLogo, javax.swing.GroupLayout.PREFERRED_SIZE, 80, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addGap(18, 18, 18)
                 .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
                     .addComponent(jLabel3)
                     .addComponent(txtUsername, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
@@ -165,7 +147,7 @@ public class LoginView extends javax.swing.JFrame {
                     .addComponent(btnKeluar))
                 .addGap(27, 27, 27)
                 .addComponent(jLabel5)
-                .addContainerGap(49, Short.MAX_VALUE))
+                .addContainerGap(42, Short.MAX_VALUE))
         );
 
         javax.swing.GroupLayout layout = new javax.swing.GroupLayout(getContentPane());
@@ -234,8 +216,6 @@ public class LoginView extends javax.swing.JFrame {
     private javax.swing.JButton btnKeluar;
     private javax.swing.JButton btnLogin;
     private javax.swing.JButton btnReset;
-    private javax.swing.JLabel jLabel1;
-    private javax.swing.JLabel jLabel2;
     private javax.swing.JLabel jLabel3;
     private javax.swing.JLabel jLabel4;
     private javax.swing.JLabel jLabel5;
