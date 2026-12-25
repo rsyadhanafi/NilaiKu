@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="Logo.png" alt="Logo NilaiKu" width="120" />
+  <img src="Gambar/Logo.png" alt="Logo NilaiKu" width="120" />
   <h1>NilaiKu — Sistem Manajemen Nilai Mahasiswa</h1>
   <p><strong>Final Project Mata Kuliah - Dasar Pemrograman</strong></p>
   <p>
@@ -21,7 +21,7 @@
 
 | Halaman Login (`LoginView`) | Halaman Input Nilai (`InputNilaiView`) | Halaman Laporan (`LaporanNilaiView`) |
 | :---: | :---: | :---: |
-| ![LoginView](screenshots/login-view.png) | ![InputNilaiView](screenshots/input-nilai-view.png) | ![LaporanNilaiView](screenshots/laporan-nilai-view.png) |
+| ![LoginView](Gambar/login-view.png) | ![InputNilaiView](Gambar/input-nilai-view.png) | ![LaporanNilaiView](Gambar/laporan-nilai-view.png) |
 
 ---
 
